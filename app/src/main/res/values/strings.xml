@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GrabTube</string>
+    <string name="url_hint">Paste YouTube, TikTok, Instagram link…</string>
+    <string name="fetch">Fetch</string>
+    <string name="download">Download</string>
+    <string name="play">Play</string>
+    <string name="paste">Paste</string>
+    <string name="fetching">Fetching formats…</string>
+    <string name="idle_hint">Paste a link → Fetch → choose quality</string>
+    <string name="download_channel">Downloads</string>
+    <string name="download_channel_desc">Download progress</string>
+    <string name="downloaded">Saved to Movies/GrabTube</string>
+    <string name="engine_preparing">Preparing engine… First launch 15–40s on low-end. Keep app open.</string>
+</resources>

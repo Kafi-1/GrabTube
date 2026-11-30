@@ -1,0 +1,10 @@
+-keep class com.yausername.** { *; }
+-keep class org.mozilla.javascript.** { *; }
+-dontwarn com.yausername.**
+-dontwarn org.mozilla.**
+-keep class org.json.** { *; }
+-keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}
+-keepnames class kotlinx.coroutines.CoroutineExceptionHandler {}
+-keepclassmembers class kotlinx.coroutines.** { volatile <fields>; }
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**
